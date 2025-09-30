@@ -1,0 +1,382 @@
+:root {
+  --default-font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Ubuntu, "Helvetica Neue", Helvetica, Arial, "PingFang SC",
+    "Hiragino Sans GB", "Microsoft Yahei UI", "Microsoft Yahei",
+    "Source Han Sans CN", sans-serif;
+}
+
+*{
+  margin: 0%;
+  padding: 0%;
+}
+
+html::-webkit-scrollbar {
+    display: none;
+}
+
+body{
+    background-color:  #0e0e0d;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/*search*/
+
+.search-and-back {
+  position: fixed;
+  top: 30px;               
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 99;
+  left: 10%;
+  right: 10%;
+  gap: 20px;
+}
+
+.search {
+  flex: 1;
+  max-width: 100%;
+  width: 300px;
+  height: 38px;
+  background: linear-gradient(rgba(23, 23, 23, 0.605), rgba(0, 0, 0, 0.541)) padding-box,
+              linear-gradient(to right, rgba(253, 253, 253, 0.603), rgba(247, 247, 247, 0)) border-box;
+  border: 2px solid transparent;
+  backdrop-filter: blur(22px);
+  border-radius: 100px;
+  color: white;
+  font-family: Montserrat, var(--default-font-family);
+  padding: 5px 5px 5px 10px;
+}
+
+.judul {
+  color: white;
+  width: 100%;
+  font-family: Montserrat, var(--default-font-family);
+  margin-right: 0%;
+  font-size: 15px;
+  font-weight: 400;
+  white-space: nowrap;
+}
+
+.filter-box select,
+.apply-btn {
+  width: 100%;
+  margin-bottom: 10px;
+  padding: 8px;
+  border-radius: 6px;
+  border: none;
+}
+
+.filter-box select {
+  background: #2e2e2e;
+  color: #fff;
+}
+
+.apply-btn {
+  background: #3e633f;
+  color: #fff;
+  font-weight: bold;
+  cursor: pointer;
+  text-shadow: 0px 0px 0px #000000;
+  transition: text-shadow 0.3s ease;
+}
+
+.apply-btn:hover {
+  background: #80b082;
+  text-shadow: 1px 1px 8px #000000;
+}
+
+.filter-wrapper {
+  position: relative; 
+  display: inline-block;
+}
+
+.filter-box {
+  display: none;
+  position: absolute;
+  top: 130%;   
+  right: 0;    
+  background: #1e1e1e;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0px 4px 12px rgba(0,0,0,0.3);
+  width: 220px;
+  margin-top: 6px;
+  z-index: 999; 
+}
+
+
+@media(max-width: 850px){
+  .judul{
+    font-size: 15px;
+  }
+  .search {
+    position: absolute;
+    left: 1%;
+    right: 0%;
+    top: 140%;
+    max-width: 90%;
+    z-index: 89;
+  }
+  .filter-button {
+    position: absolute;
+    top: 165%;
+    left: 94%;
+    right: 0%;
+    z-index: 90;
+  }
+  .filter-box {
+    top: 280%;
+    width: 150px;
+  }
+}
+
+/*search end*/
+
+/*background*/
+
+.container {
+  overflow: hidden;
+  display: flex;
+  width: 100%;
+  position: absolute;
+  z-index: 1;
+  top: 0;
+  left: 0;
+  justify-content: center;
+  height: 100vh;
+  align-items: center;
+  background-size: cover;
+}
+
+.img-contain {
+  background-position: center;
+  background-repeat: no-repeat;
+  width: 100%;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  bottom: 0%;
+  z-index: -1;
+}
+
+.rectangle2{
+  position: fixed;
+  width: 100%;
+  height: 450px;
+  background: linear-gradient(0deg, #000000, #00000000);
+  bottom: 0%;
+  left: 0%;
+  right: 0%;
+}
+
+.rectangle1{
+  position: fixed;
+  width: 100%;
+  height: 450px;
+  background: linear-gradient(0deg, #00000000, #000000d4);
+  top: 0%;
+  bottom: 0%;
+  left: 0%;
+  right: 0%;
+}
+
+.rectangle{
+  position: fixed;
+  width: 100%;
+  height: 100px;
+  background: linear-gradient(0deg, #00000000, #0000008c, #000000ce);
+  top: 0%;
+  left: 0%;
+  right: 0%;
+  z-index: 85;
+}
+
+@media(max-width: 850px) {
+  .rectangle {
+    height: 150px;
+      background: linear-gradient(0deg, #00000000, #000000b0, #000000dc);
+  }
+}
+
+/*background end*/
+
+/*menu start*/
+
+.menu-content {
+  position: absolute;
+  z-index: 80;
+  display: grid;
+  grid-template-columns: repeat(1, 1fr);
+  gap: 10px;
+  top: 20%;
+  left: 50%; 
+  width: 80%;
+  transform: translateX(-50%);
+  font-weight: 400;
+  color: white;
+  font-family: Montserrat, var(--default-font-family);
+  font-size: 12px;
+  font-weight: 400;
+  text-decoration: none;
+} 
+
+.menu-background:hover .text-menu {
+  color: rgb(110, 170, 117);
+  font-weight: 600;
+}
+
+.menu-background {
+  background-color: rgba(255, 255, 255, 0);
+  border: 2px solid white;
+  backdrop-filter: blur(22px);
+  border-radius: 50px; 
+  padding: 20px 0 25px 0;
+  text-align: center;
+  transition: border 0.3s ease;
+}
+
+.menu-background a {
+  display: block;
+}
+
+.menu-background:hover {
+  border: 2px solid rgb(110, 170, 117);
+}
+
+.text-menu{
+  color: white;
+  font-family: Montserrat, var(--default-font-family);
+  font-size: 14px;
+  font-weight: 400;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.isi-menu {
+  display: flex;
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.8s ease;
+}
+
+.isi-menu.show {
+  max-height: 1000px;
+}
+
+.menu-gambar {
+  display: flex;
+  margin-left: 0%;
+  margin-right: 5%;
+  margin-bottom: 3%;
+  margin-top: 2%;
+  min-width: 40%;
+  height: 40vh;
+}
+
+.menu-gambar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+img {
+  border-radius: 30px;
+  border: solid 2px white;
+}
+
+.daftar-isi {
+  display: flex;
+  gap: 1%;
+  align-items: flex-start;
+  margin-left: 4%;
+  margin-right: 1%;
+  margin-top: 4%;
+  width: 100%;
+}
+
+.daftar-data {
+  list-style: none;
+  margin: 0 0;
+  display: flex;
+  flex-direction: column; 
+  gap: 25px;
+  text-align: left;
+}
+
+.daftar-data li {
+  display: flex;
+  align-items: flex-start
+}
+
+.tanya {
+  font-weight: 400;
+  white-space: nowrap;
+}
+
+.daftar-titik {
+  list-style: none;
+  margin: 0 0;
+  display: flex;
+  flex-direction: column; 
+  gap: 25px;
+  text-align: left;
+}
+
+.daftar-titik li {
+  display: flex;
+  align-items: flex-start
+}
+
+.titik {
+  margin-left: 10px;
+  margin-right: 10px;
+  white-space: nowrap;
+}
+
+.daftar-data2 {
+  list-style: none;
+  margin: 0 0;
+  display: flex;
+  flex-direction: column; 
+  gap: 25px;
+  text-align: left;
+}
+
+.daftar-data2 li {
+  display: flex;
+  align-items: flex-start
+}
+
+.jawab{
+  flex: 1;
+  white-space: normal;
+}
+
+@media(max-width: 850px) {
+  .menu-content {
+    top: 23%;
+  }
+  .isi-menu {
+    flex-direction: column; 
+  }
+  .menu-gambar {
+    margin-left: 5%;
+    margin-right: 5%;
+    margin-top: 4%;
+    order: -1;
+  }
+  .daftar-isi {
+    margin-left: 6%;
+    margin-right: 5%;
+    margin-top: 5%;
+  }
+}
+
+/*menu end*/

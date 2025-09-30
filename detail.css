@@ -1,0 +1,101 @@
+:root {
+  --default-font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Ubuntu, "Helvetica Neue", Helvetica, Arial, "PingFang SC",
+    "Hiragino Sans GB", "Microsoft Yahei UI", "Microsoft Yahei",
+    "Source Han Sans CN", sans-serif;
+}
+
+body {
+    background-color: black;
+    padding: 30px;
+}
+
+.detail-container {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.position-detail {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    border: 2px solid rgb(255, 255, 255);
+    padding: 15px 40px;
+    border-radius: 40px;
+}
+
+h1, p, a {
+    font-family: Montserrat, var(--default-font-family);
+    text-decoration: none;
+}
+
+h1 {
+    color: white;
+    font-size: 50px;
+    font-weight: 600;
+    margin-top: 0%;    
+}
+
+p {
+    color: white;
+    font-size: 22px;
+    font-weight: 400;
+}
+
+/* kembali */
+.a-background {
+    background-color: white;
+    width: 12%;
+    height: auto;
+    padding-top: 5px;
+    padding-bottom: 6px;
+    margin-top: 4%;
+    position: relative;
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+    border-radius: 20px;
+    transition: background-color 0.3s ease-in-out;
+}
+
+a {
+    font-weight: 600;
+    color: rgb(0, 0, 0);
+    transition: color 0.3s ease-in-out;
+}
+
+.a-background:hover {
+    background-color: #568057;
+}
+
+.a-background:hover a {
+    color: white;
+}
+
+.img-detail {
+    display: flex;
+    margin-left: 0%;
+    margin-bottom: 3%;
+    margin-top: 2%;
+    min-width: 20%;
+    height: 65vh;
+}
+
+.img-detail img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+img {
+    border-radius: 30px;
+    border: solid 2px white;
+}
+
+

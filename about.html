@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FloraIndo</title>
+    <link rel="website icon" type="png" href="gambar/logoFloraIndo.png">
+    <link rel="stylesheet" href="about.css">
+    <link href="https://fonts.googleapis.com/css2?family=Mea+Culpa&amp;display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600&amp;display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@200;300;400;500&display=swap" />
+
+</head>
+<body>
+    <div class="main-container">
+        <!-- background -->
+        <div class="container">
+            <div class="rectangle1"></div>
+            <img src="gambar/shiyan-shirani-ZaD-QrtJehE-unsplash.jpg" class="img-contain">
+            <div class="rectangle2"></div>
+        </div>
+        <!-- end background -->
+
+        <!-- nav star -->
+        <nav>
+            <ul class="sidebar">
+            <li onclick=hideSidebar()><a href="#"><svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#e3e3e3"><path d="m256-200-56-56 224-224-224-224 56-56 224 224 224-224 56 56-224 224 224 224-56 56-224-224-224 224Z"/></svg></a></li>
+            <li><a href="home.php" class="nav-list">HOME</a></li>
+            <li><a href="about.html" class="nav-list">ABOUT</a></li>
+            <li><a href="information.php" class="nav-list">INFORMATION</a></li>
+            <li><a href="contact.html" class="nav-list">CONTACT</a></li>
+            </ul>
+            <ul class="navbar">
+            <li class="hideOnMobile"><a href="home.php" class="nav-list">HOME</a></li>
+            <li class="hideOnMobile"><a href="about.html" class="nav-list active">ABOUT</a></li>
+            <li class="hideOnMobile"><a href="information.php" class="nav-list">INFORMATION</a></li>
+            <li class="hideOnMobile"><a href="contact.html" class="nav-list">CONTACT</a></li>
+            </ul>
+            <div class="navmenu-bg">
+            <li class="menu-button"onclick=showSidebar()><a href="#"><svg xmlns="http://www.w3.org/2000/svg" height="40px" viewBox="0 -960 960 960" width="40px" fill="#e3e3e3"><path d="M120-240v-80h720v80H120Zm0-200v-80h720v80H120Zm0-200v-80h720v80H120Z"/></svg></a></li>
+            </div>
+        </nav> 
+
+        <script>
+            function showSidebar(){
+                const sidebar = document.querySelector('.sidebar')
+                sidebar.style.display = 'flex'
+            }
+            function hideSidebar(){
+                const sidebar = document.querySelector('.sidebar')
+                sidebar.style.display = 'none'
+            }
+        </script>
+        <!-- nav end -->
+
+        <section class="hero">
+        <div class="hero-overlay">
+            <h1>TENTANG</h1>
+            <h2>
+                <span class="f">F</span>lora<span class="indo">Indo</span>
+            </h2>
+        </div>
+        </section>
+
+        <!-- 1 -->
+        <section class="about">
+        <h2 class="utama">
+            Mengenal Flora<span class="red-text"> Nusantara</span> Lewat Satu Platform
+        </h2>
+
+        <div class="about-content">
+            <!-- KIRI: TEKS + GAMBAR -->
+            <div class="about-left">
+            <p>
+                <span class="white-text">FloraIndo</span> adalah website yang dirancang sebagai media informasi
+                <span class="white-text">flora</span><span class="red-text"> Indonesia</span> yang kaya, unik, dan penuh nilai ilmiah maupun budaya.
+                Website ini menyajikan data dan informasi mengenai tumbuhan asli Indonesia, mulai dari
+                <span class="white-text">tanaman obat, bunga hias,</span> hingga
+                <span class="white-text">flora langka</span> yang menjadi identitas alam
+                <span class="red-text">Nusantara</span>.
+            </p>
+            <img src="gambar/Rectangle 32.png" alt="Hutan Indonesia">
+            </div>
+
+            <!-- KANAN: GAMBAR SENDIRI -->
+            <div class="about-right">
+            <img src="gambar/4 1.png" alt="Tanaman Indonesia">
+            </div>
+        </div>
+
+        <!-- 2 -->
+
+        <div class="discussion-text">
+        <p>
+            Diskusikan untuk <span class="white-text">pelajar, mahasiswa</span>, dan 
+            <span class="white-text">masyarakat umum, FloraIndo</span> bertujuan untuk menumbuhkan rasa <span class="red-text">cinta</span> terhadap kekayaan flora Indonesia, sekaligus mendukung upaya pelestarian lingkungan melalui edukasi berbasis digital.
+        </p>
+        </div>
+
+        <section class="gallery">
+        <div class="gallery-grid">
+            <div class="gallery-item">
+                <img src="gambar/202e2c8e-4bc5-47df-8595-c7278a8d7247.jpeg" alt="gambar 1">
+            </div>
+            <div class="gallery-item">
+                <img src="gambar/presentasi.jpg" alt="gambar 2">
+            </div>
+            <div class="gallery-item">
+                <img src="gambar/a24b970f-5eb2-4140-875f-f2a782356ac7.jpeg" alt="gambar 3">
+            </div>
+        </div>
+        </section>
+
+        </section>
+
+        <!-- 3 -->
+        <section class="quote-section">
+        <div class="quote-container">
+            <div class="quote-image">
+                <img src="gambar/plant.png" alt="Tanaman di tangan">
+            </div>
+            <div class="quote-text">
+                <hr>
+                    <p>"<span class="white-text">Satu</span> langkah kecil untuk eksplorasi <span class="white-text">flora, satu</span> lompatan besar untuk edukasi dan pelestarian alam <span class="red-text">Nusantara</span>"</p>
+                <hr>
+            </div>
+        </div>
+        </section>                      
+        <!-- end -->
+
+        <!-- 4 -->
+        <section class="tentang-kami-section">
+        <div class="tentang-kami-container">
+            <div class="deskripsi">
+                <h1 class="text-tentang">Tentang Kami -</h1>
+                <h2 class="text-syntax">SyntaxSquad</h2>
+                <p>Kami, SyntaxSquad, adalah tim pelajar yang memadukan semangat teknologi dan cinta lingkungan.
+                     FloraIndo lahir dari keinginan kami untuk membuat informasi Flora Indonesia lebih dekat, mudah diakses, 
+                     dan menarik untuk semua kalangan. Bukan sekedar projek, ini adalah karya, pembuktian, 
+                     dan bentuk kepedulian kami terhadap alam Indonesia. 
+                </p>
+            </div>
+            <div class="foto-kami">
+                <img src="gambar/kami.jpeg" alt="anggota SyntaxSquad">
+            </div>
+        </div>
+        </section>
+        <!-- end -->
+
+        <!-- 5 -->
+        <section class="end-section">
+            <div class="end-container">
+                <p>Teknologi tak hanya soal <span class="white-text">kode</span>, tapi juga tentang <u>dampak</u> yang bisa kita ciptakan.</span></p>
+                <p><b>-SyntaxSquad</b></p>
+            </div>
+        </section>
+        <!-- end -->
+        
+        <!-- Footer -->
+        <footer class="footer">
+            <div class="footer-container">
+                <div class="footer-column">
+                    <h3>About FloraIndo</h3>
+                    <p>Platform terdepan untuk melestarikan dan mempromosikan keanekaragaman flora Indonesia. Kami berkomitmen memberikan informasi lengkap tentang tanaman endemik, obat, hias, dan pangan Indonesia.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-facebook"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Quick Links</h3>
+                    <div class="footer-links">
+                        <a href="home.php">Home</a>
+                        <a href="about.html">About</a>
+                        <a href="information.php">Information</a>
+                        <a href="contact.html">Contact</a>
+                        <a href="tanaman_endemik.php">Tanaman Endemik</a>
+                        <a href="tanaman_obat.php">Tanaman Obat</a>
+                        <a href="tanaman_hias.php">Tanaman Hias</a>
+                        <a href="tanaman_pangan.php">Tanaman Pangan</a>
+                        <a href="tanaman_kayu.php">Tanaman Kayu</a>
+                        <a href="tanaman_langka.php">Tanaman Langka</a>
+                    </div>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Contact Info</h3>
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <i class="fa-brands fa-whatsapp"></i>
+                            <span>+62 8820929339</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fa-solid fa-envelope"></i>
+                            <span>floraindo@email.com</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fa-solid fa-globe"></i>
+                            <span>www.floraindo.co.id</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fa-brands fa-instagram"></i>
+                            <span>@floraindo_ofc</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2025 FloraIndo. All rights reserved. | Designed with ❤️ for Indonesia's Flora</p>
+            </div>
+        </footer>
+        <!-- Footer End -->
+
+    </div>
+</body>
+</html>

@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8" />
+    <title>FloraIndo</title>
+    <link rel="website icon" type="png" href="gambar/logoFloraIndo.png">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@200;300;400;500&display=swap" />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Mea+Culpa:wght@400&display=swap" /> 
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="contact.css">
+</head>
+<body>
+    <div class="main-container">
+        <!-- background -->
+        <div class="container">
+            <div class="rectangle1"></div>
+            <img src="gambar/shiyan-shirani-ZaD-QrtJehE-unsplash.jpg" class="img-contain">
+            <div class="rectangle2"></div>
+        </div>
+        <!-- end background -->
+
+        <!-- navbar -->
+        <nav>
+            <ul class="sidebar">
+            <li onclick=hideSidebar()><a href="#"><svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#e3e3e3"><path d="m256-200-56-56 224-224-224-224 56-56 224 224 224-224 56 56-224 224 224 224-56 56-224-224-224 224Z"/></svg></a></li>
+            <li><a href="home.php" class="nav-list">HOME</a></li>
+            <li><a href="about.html" class="nav-list">ABOUT</a></li>
+            <li><a href="information.php" class="nav-list">INFORMATION</a></li>
+            <li><a href="contact.html" class="nav-list">CONTACT</a></li>
+            </ul>
+            <ul class="navbar">
+            <li class="hideOnMobile"><a href="home.php" class="nav-list">HOME</a></li>
+            <li class="hideOnMobile"><a href="about.html" class="nav-list">ABOUT</a></li>
+            <li class="hideOnMobile"><a href="information.php" class="nav-list">INFORMATION</a></li>
+            <li class="hideOnMobile"><a href="contact.html" class="nav-list active">CONTACT</a></li>
+            </ul>
+            <div class="navmenu-bg">
+            <li class="menu-button"onclick=showSidebar()><a href="#"><svg xmlns="http://www.w3.org/2000/svg" height="40px" viewBox="0 -960 960 960" width="40px" fill="#e3e3e3"><path d="M120-240v-80h720v80H120Zm0-200v-80h720v80H120Zm0-200v-80h720v80H120Z"/></svg></a></li>
+            </div>
+        </nav> 
+
+        <script>
+            function showSidebar(){
+                const sidebar = document.querySelector('.sidebar')
+                sidebar.style.display = 'flex'
+            }
+            function hideSidebar(){
+                const sidebar = document.querySelector('.sidebar')
+                sidebar.style.display = 'none'
+            }
+        </script>
+        <!-- navbar end -->
+
+        <div class="wraper-container">
+        <!-- text -->
+        <div class="text-container">
+            <div class="text1">
+                <span class="hubungi">HUBUNGI</span>
+                <span class="kami">KAMI</span>
+            </div>
+            <div class="text2">
+                <span>Punya pertanyaan, saran, atau ingin berkolaborasi? Kami dengan senang hati akan <br>mendengarkanmu!</span>
+            </div>
+        </div>
+        <!-- end -->
+
+        <!-- contact start -->
+        <div class="contact-section">
+            <div class="contact-info">
+                <p><i class="fa-brands fa-whatsapp"></i> +62 8820929339</p>
+                <p><i class="fa-solid fa-globe"></i> www.floraindo.co.id</p>
+                <p><i class="fa-solid fa-envelope"></i>floraindo@email.com</p>
+                <p><i class="fa-brands fa-instagram"></i> @floraindo_ofc</p>
+            </div>
+            <form action="contact.php" method="POST">
+            <div class="contact-form">
+                <input type="text" placeholder="Nama" class="nama" name="nama"  required>
+                <input type="email" placeholder="Email" class="email" name="email"  required>
+                <textarea placeholder="Pesan" class="pesan" name="pesan"  required></textarea>
+                <button type="submit" class="kirim" name="kirim"> <b>KIRIM</b> </button>
+            </div>
+            </form>
+        </div>
+        <!-- contact end -->
+        </div>
+        <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-column">
+                <h3>About FloraIndo</h3>
+                <p>Platform terdepan untuk melestarikan dan mempromosikan keanekaragaman flora Indonesia. Kami berkomitmen memberikan informasi lengkap tentang tanaman endemik, obat, hias, dan pangan Indonesia.</p>
+                <div class="social-links">
+                    <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-facebook"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-column">
+                <h3>Quick Links</h3>
+                <div class="footer-links">
+                    <a href="home.php">Home</a>
+                    <a href="about.html">About</a>
+                    <a href="information.php">Information</a>
+                    <a href="contact.html">Contact</a>
+                    <a href="tanaman_endemik.php">Tanaman Endemik</a>
+                    <a href="tanaman_obat.php">Tanaman Obat</a>
+                    <a href="tanaman_hias.php">Tanaman Hias</a>
+                    <a href="tanaman_pangan.php">Tanaman Pangan</a>
+                    <a href="tanaman_kayu.php">Tanaman Kayu</a>
+                    <a href="tanaman_langka.php">Tanaman Langka</a>
+                </div>
+            </div>
+            
+            <div class="footer-column">
+                <h3>Contact Info</h3>
+                <div class="contact-info-footer">
+                    <div class="contact-item-footer">
+                        <i class="fa-brands fa-whatsapp"></i>
+                        <span>+62 8820929339</span>
+                    </div>
+                    <div class="contact-item-footer">
+                        <i class="fa-solid fa-envelope"></i>
+                        <span>floraindo@email.com</span>
+                    </div>
+                    <div class="contact-item-footer">
+                        <i class="fa-solid fa-globe"></i>
+                        <span>www.floraindo.co.id</span>
+                    </div>
+                    <div class="contact-item-footer">
+                        <i class="fa-brands fa-instagram"></i>
+                        <span>@floraindo_ofc</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>&copy; 2025 FloraIndo. All rights reserved. | Designed with ❤️ for Indonesia's Flora</p>
+        </div>
+    </footer>
+    <!-- Footer End -->
+    </div>
+    
+</body>
+</html>

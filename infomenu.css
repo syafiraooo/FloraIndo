@@ -1,0 +1,376 @@
+:root {
+  --default-font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Ubuntu, "Helvetica Neue", Helvetica, Arial, "PingFang SC",
+    "Hiragino Sans GB", "Microsoft Yahei UI", "Microsoft Yahei",
+    "Source Han Sans CN", sans-serif;
+}
+
+html::-webkit-scrollbar {
+    display: none;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+}
+
+input,
+select,
+textarea,
+button {
+  outline: 0;
+}
+
+.main-container {
+  position: relative;
+  width: 1280px;
+  height: 841px;
+  margin: 0 auto;
+  background: #0e0e0d;
+  overflow: hidden;
+}
+.flex-row {
+  position: relative;
+  width: 1082.688px;
+  height: 55px;
+  margin: 40px 0 0 102px;
+  z-index: 30;
+}
+.tumbuhan-endemik {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  position: absolute;
+  width: 422px;
+  height: 55px;
+  top: 0;
+  left: 58px;
+  color: #ffffff;
+  font-family: Montserrat, var(--default-font-family);
+  font-size: 28px;
+  font-weight: 500;
+  line-height: 34.132px;
+  text-align: left;
+  z-index: 30;
+}
+.left-arrow {
+  position: absolute;
+  width: 39px;
+  height: 47px;
+  top: 4px;
+  left: 0;
+  background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2025-08-05/bUJCxtJxZ0.png)
+    no-repeat center;
+  background-size: contain;
+  z-index: 24;
+}
+.rectangle {
+  position: absolute;
+  width: 31.21%;
+  height: 75.68%;
+  top: 9.09%;
+  left: 63.27%;
+  background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2025-08-05/igKSNV7xOY.png)
+    no-repeat center;
+  background-size: 100% 100%;
+  z-index: 26;
+  border-radius: 100px;
+  backdrop-filter: blur(12px);
+}
+.rectangle-1 {
+  position: absolute;
+  width: 4.16%;
+  height: 80.81%;
+  top: 9.09%;
+  left: 95.84%;
+  background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2025-08-05/iCgiAT3wC1.png)
+    no-repeat center;
+  background-size: 100% 100%;
+  z-index: 27;
+  border-radius: 100px;
+  backdrop-filter: blur(12px);
+}
+.conversion {
+  position: relative;
+  width: 38.713px;
+  height: 21.164px;
+  margin: 11.993px 0 0 2.112px;
+  background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2025-08-05/nUA8Z6fohm.png)
+    no-repeat center;
+  background-size: contain;
+  z-index: 28;
+}
+.search {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  position: absolute;
+  height: 29.94%;
+  top: 33.46%;
+  left: 64.5%;
+  color: rgba(255, 255, 255, 0.49);
+  font-family: Montserrat, var(--default-font-family);
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 14.814px;
+  text-align: left;
+  white-space: nowrap;
+  z-index: 29;
+}
+.rectangle-2 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  width: 1078.33px;
+  height: 66.4px;
+  margin: 56px 0 0 107px;
+  background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2025-08-05/TBKnnMKipN.png)
+    no-repeat center;
+  background-size: cover;
+  z-index: 4;
+  border-radius: 48px;
+  backdrop-filter: blur(12px);
+}
+.andalas {
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  flex-shrink: 0;
+  position: relative;
+  width: 851.26px;
+  height: 28px;
+  color: #ffffff;
+  font-family: Montserrat, var(--default-font-family);
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 19.504px;
+  text-align: center;
+  white-space: nowrap;
+  z-index: 4;
+}
+.rectangle-3 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  width: 1078.332px;
+  height: 66.402px;
+  margin: 7.6px 0 0 107px;
+  background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2025-08-05/wVKZsoCseW.png)
+    no-repeat center;
+  background-size: cover;
+  z-index: 7;
+  border-radius: 100px;
+  backdrop-filter: blur(12px);
+}
+.andalas-4 {
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  flex-shrink: 0;
+  position: relative;
+  width: 850.278px;
+  height: 19.367px;
+  color: #ffffff;
+  font-family: Montserrat, var(--default-font-family);
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 19.367px;
+  text-align: center;
+  white-space: nowrap;
+  z-index: 7;
+}
+.rectangle-5 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  width: 1078.332px;
+  height: 66.402px;
+  margin: 7.609px 0 0 107px;
+  background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2025-08-05/M8uYSWyycb.png)
+    no-repeat center;
+  background-size: cover;
+  z-index: 10;
+  border-radius: 100px;
+  backdrop-filter: blur(12px);
+}
+.andalas-6 {
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  flex-shrink: 0;
+  position: relative;
+  width: 850.278px;
+  height: 19.367px;
+  color: #ffffff;
+  font-family: Montserrat, var(--default-font-family);
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 19.367px;
+  text-align: center;
+  white-space: nowrap;
+  z-index: 10;
+}
+.rectangle-7 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  width: 1078.332px;
+  height: 66.402px;
+  margin: 7.609px 0 0 107px;
+  background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2025-08-05/YHhgCAjBzt.png)
+    no-repeat center;
+  background-size: cover;
+  z-index: 13;
+  border-radius: 100px;
+  backdrop-filter: blur(12px);
+}
+.andalas-8 {
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  flex-shrink: 0;
+  position: relative;
+  width: 850.278px;
+  height: 19.367px;
+  color: #ffffff;
+  font-family: Montserrat, var(--default-font-family);
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 19.367px;
+  text-align: center;
+  white-space: nowrap;
+  z-index: 13;
+}
+.rectangle-9 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  width: 1078.332px;
+  height: 66.402px;
+  margin: 7.609px 0 0 107px;
+  background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2025-08-05/ZMBxrhaGHM.png)
+    no-repeat center;
+  background-size: cover;
+  z-index: 16;
+  border-radius: 100px;
+  backdrop-filter: blur(12px);
+}
+.andalas-a {
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  flex-shrink: 0;
+  position: relative;
+  width: 850.278px;
+  height: 19.367px;
+  color: #ffffff;
+  font-family: Montserrat, var(--default-font-family);
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 19.367px;
+  text-align: center;
+  white-space: nowrap;
+  z-index: 16;
+}
+.rectangle-b {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  width: 1078.332px;
+  height: 66.402px;
+  margin: 7.608px 0 0 107px;
+  background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2025-08-05/3oKHSpVFg4.png)
+    no-repeat center;
+  background-size: cover;
+  z-index: 19;
+  border-radius: 100px;
+  backdrop-filter: blur(12px);
+}
+.andalas-c {
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  flex-shrink: 0;
+  position: relative;
+  width: 850.278px;
+  height: 19.367px;
+  color: #ffffff;
+  font-family: Montserrat, var(--default-font-family);
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 19.367px;
+  text-align: center;
+  white-space: nowrap;
+  z-index: 19;
+}
+.rectangle-d {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  width: 1078.332px;
+  height: 66.402px;
+  margin: 7.609px 0 0 107px;
+  background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2025-08-05/yQM7V4KuU8.png)
+    no-repeat center;
+  background-size: cover;
+  z-index: 22;
+  border-radius: 100px;
+  backdrop-filter: blur(12px);
+}
+.andalas-e {
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  flex-shrink: 0;
+  position: relative;
+  width: 850.278px;
+  height: 19.367px;
+  color: #ffffff;
+  font-family: Montserrat, var(--default-font-family);
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 19.367px;
+  text-align: center;
+  white-space: nowrap;
+  z-index: 22;
+}
+.qiera-pradiestha-jzugf-u {
+  position: absolute;
+  width: 1340px;
+  height: 857px;
+  top: 0;
+  left: -34px;
+  background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2025-08-05/rZnEWRAsHO.png)
+    no-repeat center;
+  background-size: cover;
+}
+.rectangle-f {
+  position: absolute;
+  width: 1351px;
+  height: 201px;
+  top: 0;
+  left: -33px;
+  background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2025-08-05/OY63mSY9rm.png)
+    no-repeat center;
+  background-size: cover;
+  z-index: 23;
+}
+.rectangle-10 {
+  position: absolute;
+  width: 1351px;
+  height: 452px;
+  top: 421px;
+  left: -33px;
+  background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2025-08-05/c5REiATf2D.png)
+    no-repeat center;
+  background-size: cover;
+  z-index: 1;
+  border-radius: 100px;
+}
